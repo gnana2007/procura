@@ -1,5 +1,5 @@
 """Supplier delivery-delay risk: logistic regression in numpy. Chosen over an LLM because the task is
-small tabular binary classification Parameters are a flat ndarray -> trivially exchangeable via Flower."""
+small tabular binary classification Parameters are a flat ndarray --> trivially exchangeable via Flower."""
 import numpy as np
 
 FEATURES = ["distance_km", "order_qty", "supplier_past_delay_rate", "lead_time_days", "peak_season", "weather_risk", "supplier_load"]
