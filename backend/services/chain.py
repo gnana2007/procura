@@ -1,4 +1,4 @@
-"""EVM chain adapter (Hedera Testnet via JSON-RPC relay, or local Hardhat node). web3.py + compiled Hardhat artifacts.
+"""EVM chain adapter (Hedera Testnet via JSON-RPC relay, or local Hardhat node. web3.py + compiled Hardhat artifacts.
 Rules: every call returns status confirmed|failed with the real tx hash/receipt; if the chain is not configured, calls return
 status 'not_executed' with tx_hash None. NEVER fabricates a hash. The LLM layer has no access to this module."""
 import json, os
