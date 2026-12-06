@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-bg font-sans text-sm text-t1 antialiased; }
+.num { @apply font-mono tabular-nums; }
+.th { @apply pb-2 pr-4 text-left text-xs font-normal text-t3; }
+.td { @apply py-2 pr-4 align-top text-sm; }
+.btn { @apply inline-flex h-9 items-center gap-2 rounded-lg bg-t1 px-4 text-sm font-medium text-bg transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-40; }
+.btn-ghost { @apply inline-flex h-9 items-center gap-2 rounded-lg border border-line px-4 text-sm text-t1 transition-colors hover:bg-raised focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-40; }
+.btn-ghost[aria-pressed="true"] { @apply border-t3 bg-raised; }

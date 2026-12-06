@@ -1,0 +1,9 @@
+.env
+node_modules
+*.db
+artifacts
+cache
+typechain-types
+__pycache__
+dist
+.venv
