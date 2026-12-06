@@ -7,7 +7,7 @@ export const Card = ({ title, right, children, className = "" }: { title?: strin
     {children}
   </section>);
 
-/** Signature: hollow dot = stays on the business's own machine, filled dot = shared. Used the same way everywhere. */
+/** Signature- hollow dot = stays on the business's own machine, filled dot = shared. Used the same way everywhere. */
 export const Dot = ({ kind }: { kind: "local" | "shared" }) => (
   <span aria-hidden className={`inline-block size-2 shrink-0 rounded-full ${kind === "shared" ? "bg-accent" : "border border-t3"}`} />);
 export const Visibility = ({ kind, label }: { kind: "local" | "shared"; label: string }) => (
